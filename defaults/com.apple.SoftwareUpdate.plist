@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AvailableUpdatesNotificationCountKey</key>
+	<integer>2</integer>
+	<key>AvailableUpdatesNotificationProductKey</key>
+	<string>MSU_UPDATE_25D5087f_full_26.3_minor</string>
+	<key>UserNotificationDate</key>
+	<date>2026-11-08T01:23:42Z</date>
+</dict>
+</plist>

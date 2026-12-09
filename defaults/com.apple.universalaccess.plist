@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>History</key>
+	<dict>
+		<key>MouseKeys</key>
+		<array>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-06 14:07:39</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-06 14:07:39</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-06 17:24:07</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-07 16:34:27</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-08 16:35:02</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-09 16:34:46</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-10 23:10:31</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-11 16:34:53</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-12 02:36:06</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-12 02:36:06</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-12 02:36:06</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-12 02:36:06</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-12 03:11:58</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-13 08:03:10</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-14 02:51:23</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 03:49:01</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 10:06:45</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 10:06:45</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 10:06:45</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 10:06:45</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-15 10:22:50</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-16 10:28:09</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-17 10:21:53</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-18 10:22:06</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-19 17:53:35</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-20 10:21:50</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-21 10:59:28</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-22 10:22:43</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-23 10:22:02</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-24 10:21:49</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-25 11:44:51</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-26 10:22:20</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-27 14:18:11</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:21:56</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:21:57</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:21:57</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:21:57</string>
+				<key>Reason</key>
+				<string>SessionChangedIsDisabled</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:28:13</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-28 04:43:49</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-29 08:26:54</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-11-30 08:07:20</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-01 04:37:00</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-02 15:35:23</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-03 04:37:01</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-04 10:27:31</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-05 04:37:47</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-06 11:34:59</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-07 04:37:02</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-08 04:36:56</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>Date</key>
+				<string>2026-12-09 06:19:18</string>
+				<key>Reason</key>
+				<string>LoadingPrefsA</string>
+				<key>State</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>closeViewHotkeysEnabled</key>
+	<false/>
+	<key>closeViewZoomDisplayID</key>
+	<integer>0</integer>
+	<key>closeViewZoomFactor</key>
+	<real>1</real>
+	<key>closeViewZoomFactorBeforeTermination</key>
+	<real>1</real>
+	<key>headMouseSensitivity</key>
+	<real>0.5</real>
+	<key>headMouseTolerance</key>
+	<real>0.0</real>
+	<key>hoverColorEnabled</key>
+	<false/>
+	<key>hoverTextEnabled</key>
+	<false/>
+	<key>hoverTypingEnabled</key>
+	<false/>
+	<key>keyboardAccessCommandMap</key>
+	<data>
+	YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMS
+	AAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGjCwwRVSRudWxs0g0ODxBfEBNj
+	b21tYW5kc1RvS2V5Q2hvcmRzViRjbGFzc4AAgALSEhMUFVokY2xhc3NuYW1lWCRjbGFz
+	c2VzXxAWQVhTU0tleWJvYXJkQ29tbWFuZE1hcKIWF18QFkFYU1NLZXlib2FyZENvbW1h
+	bmRNYXBYTlNPYmplY3QIERokKTI3SUxRU1ddYnh/gYOIk5y1uNEAAAAAAAABAQAAAAAA
+	AAAYAAAAAAAAAAAAAAAAAAAA2g==
+	</data>
+	<key>keyboardAccessFocusRingTimeout</key>
+	<real>15</real>
+	<key>liveSpeechEnabled</key>
+	<false/>
+	<key>login</key>
+	<false/>
+	<key>sessionChange</key>
+	<false/>
+	<key>slowKey</key>
+	<false/>
+	<key>slowKeyDelay</key>
+	<integer>250</integer>
+	<key>stickyKey</key>
+	<false/>
+	<key>switchAutoScanElementInterval</key>
+	<real>0.5</real>
+	<key>switchAutoScanPanelInterval</key>
+	<real>0.5</real>
+	<key>switchCoalescePressesDuration</key>
+	<real>0.0</real>
+	<key>switchFirstElementDelay</key>
+	<real>0.0</real>
+	<key>switchHideUITimeout</key>
+	<real>15</real>
+	<key>switchHoldBeforeRepeatDuration</key>
+	<real>3</real>
+	<key>switchMinimumPressDuration</key>
+	<real>0.0</real>
+	<key>switchSweepingCursorSpeed</key>
+	<real>5</real>
+	<key>useStickyKeysShortcutKeys</key>
+	<false/>
+</dict>
+</plist>

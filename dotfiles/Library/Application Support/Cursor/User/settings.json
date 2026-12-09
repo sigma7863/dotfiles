@@ -1,0 +1,8 @@
+{
+    "terminal.integrated.enableImages": true,
+    "window.commandCenter": true,
+    "explorer.confirmDelete": false,
+    "window.autoDetectColorScheme": false,
+    "editor.accessibilitySupport": "off",
+    "update.releaseTrack": "dev"
+}

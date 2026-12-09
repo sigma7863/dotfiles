@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.tinsel-alpha.wallpaper</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/python3</string>
+    <string>/Users/sigma7863/tinsel-alpha/portrait/auto_wallpaper.py</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/sigma7863/tinsel-alpha/portrait</string>
+  <key>StartInterval</key>
+  <integer>21600</integer>
+  <key>StandardOutPath</key>
+  <string>/Users/sigma7863/tinsel-alpha/portrait/wallpaper.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/sigma7863/tinsel-alpha/portrait/wallpaper.log</string>
+</dict>
+</plist>

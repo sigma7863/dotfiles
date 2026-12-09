@@ -1,0 +1,10 @@
+{
+  "amp.mcpServers": {
+    "browse": {
+      "command": "/Users/sigma7863/.local/bin/browse",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>MiniBuddyLaunch</key>
+	<false/>
+	<key>NSWindow Frame LowMemoryPanel</key>
+	<string>486 242 393 394 0 0 1470 923 </string>
+	<key>NSWindow Frame ProcessPanel</key>
+	<string>215 0 370 310 0 0 1470 923 </string>
+	<key>TALLogoutReason</key>
+	<string>Shut Down</string>
+	<key>oneTimeSSMigrationComplete</key>
+	<true/>
+</dict>
+</plist>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BentoBoxCustomizationState</key>
+	<data>
+	eyJNb3ZlZENvbnRyb2xUb01lbnVCYXIiOmZhbHNlLCJMYXN0Q2hhbmdlRGF0ZSI6Nzg1
+	Njk3MjQyLjgwOTU5NSwiUmVzaXplZENvbnRyb2wiOnRydWUsIkFkZGVkQ29udHJvbCI6
+	dHJ1ZSwiUmVtb3ZlZENvbnRyb2wiOnRydWUsIkN1c3RvbWl6ZWRDb250cm9sIjp0cnVl
+	fQ==
+	</data>
+	<key>HasAttemptedMenuBarWorkflowMigration</key>
+	<true/>
+	<key>LastHeartbeatDateString.daily</key>
+	<string>2026-12-08T21:08:32Z</string>
+	<key>LastPeriodicAnalyticsPostDate</key>
+	<date>2026-12-08T17:17:03Z</date>
+	<key>LiveActivityState</key>
+	<data>
+	eyJDb21wYW5pb25QYWlyZWQiOmZhbHNlLCJTZXR0aW5nRW5hYmxlZCI6dHJ1ZSwiU2V0
+	dGluZ0V2ZXJFZGl0ZWQiOnRydWUsIkVuYWJsZWQiOmZhbHNlLCJMYXN0Q2hhbmdlRGF0
+	ZSI6Nzg2MTIxMDUxLjIyMzU2Nn0=
+	</data>
+	<key>MenuBarCustomizationState</key>
+	<data>
+	eyJSZW1vdmVkQ29udHJvbCI6dHJ1ZSwiQWRkZWRDb250cm9sIjp0cnVlLCJSZW1vdmVk
+	QmVudG9Cb3giOmZhbHNlLCJMYXN0Q2hhbmdlRGF0ZSI6Nzg1NjY5MjUyLjY1NjYxNSwi
+	QWRkZWRCZW50b0JveCI6dHJ1ZSwiTW92ZWRDb250cm9sVG9CZW50b0JveCI6ZmFsc2Us
+	IkN1c3RvbWl6ZWRDb250cm9sIjpmYWxzZX0=
+	</data>
+	<key>NSStatusItem Preferred Position AccessibilityShortcuts</key>
+	<real>394</real>
+	<key>NSStatusItem Preferred Position Battery</key>
+	<real>274</real>
+	<key>NSStatusItem Preferred Position BentoBox</key>
+	<real>151</real>
+	<key>NSStatusItem Preferred Position BentoBox-0</key>
+	<real>151</real>
+	<key>NSStatusItem Preferred Position FocusModes</key>
+	<real>356</real>
+	<key>NSStatusItem Preferred Position KeyboardBrightness</key>
+	<real>360</real>
+	<key>NSStatusItem Preferred Position Sound</key>
+	<real>394</real>
+	<key>NSStatusItem Visible AccessibilityShortcuts</key>
+	<false/>
+	<key>NSStatusItem Visible BentoBox</key>
+	<true/>
+	<key>NSStatusItem Visible FocusModes</key>
+	<false/>
+	<key>NSStatusItem Visible Item-0</key>
+	<false/>
+	<key>NSStatusItem Visible Item-1</key>
+	<false/>
+	<key>NSStatusItem Visible Item-10</key>
+	<false/>
+	<key>NSStatusItem Visible Item-11</key>
+	<false/>
+	<key>NSStatusItem Visible Item-2</key>
+	<false/>
+	<key>NSStatusItem Visible Item-3</key>
+	<false/>
+	<key>NSStatusItem Visible Item-4</key>
+	<false/>
+	<key>NSStatusItem Visible Item-5</key>
+	<false/>
+	<key>NSStatusItem Visible Item-6</key>
+	<false/>
+	<key>NSStatusItem Visible Item-7</key>
+	<false/>
+	<key>NSStatusItem Visible Item-8</key>
+	<false/>
+	<key>NSStatusItem Visible Item-9</key>
+	<false/>
+	<key>NSStatusItem Visible Sound</key>
+	<false/>
+	<key>NSStatusItem VisibleCC AudioVideoModule</key>
+	<true/>
+	<key>NSStatusItem VisibleCC Battery</key>
+	<true/>
+	<key>NSStatusItem VisibleCC BentoBox-0</key>
+	<true/>
+	<key>NSStatusItem VisibleCC Clock</key>
+	<true/>
+	<key>NSStatusItem VisibleCC KeyboardBrightness</key>
+	<true/>
+	<key>RemoteLiveActivitiesEnabled</key>
+	<true/>
+	<key>missionControlTooltipCount</key>
+	<integer>2</integer>
+</dict>
+</plist>

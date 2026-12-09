@@ -1,0 +1,10 @@
+onboarding = false
+
+[ui.sound]
+enabled = true
+
+[ui.toast]
+enabled = true
+
+[ui]
+agent_panel_sort = "spaces"
